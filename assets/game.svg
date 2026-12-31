@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 172" fill="#202321" font-family="Arial,Helvetica,sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(20px,-12px) rotate(22deg)}}
+@keyframes pulse{to{transform:scaleY(.21)}}
+@keyframes scan{to{transform:translateX(186px)}}
+@keyframes run{to{stroke-dashoffset:-400}}
+@keyframes rise{to{transform:translateY(-35px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="172" fill="#E9E5DC"/>
+<g transform="translate(823 86)"><g fill="none" stroke-width="17"><path d="M-145 43H-80V-36H10V27H80V-43H149" stroke="#A6A995"/><path d="M-145 43H-80V-36H10V27H80V-43H149" stroke="#202321" stroke-dasharray="134 266" style="animation:run 5s linear infinite"/></g><rect x="126" y="19" width="21" height="21" fill="#C17B5B"/></g>
+<text x="41" y="54" font-size="19" letter-spacing="2">02  /  BROWSER EXTENSION</text>
+<text x="37" y="125" font-size="56" letter-spacing="-2.6">GameBreak</text>
+</svg>

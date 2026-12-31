@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 150" font-family="Arial,Helvetica,sans-serif">
+  <style>
+    @keyframes slide { to { transform: translateX(260px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .accent { animation: slide 6s ease-in-out -1s infinite alternate }
+    }
+  </style>
+  <rect width="350" height="150" rx="9" fill="#292D29"/>
+  <g transform="translate(21 20)"><path d="M12 2l10 6v9l-10 5-10-5V8zM2 8l10 6 10-6M12 14v8M7 5l10 6" stroke="#A6A995" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="59" y="40" fill="#E9E5DC" font-size="22" font-weight="700">AI &amp; Tools</text>
+  <path d="M22 61H328" stroke="#3B403B" stroke-width="2"/>
+  <path class="accent" d="M22 61h46" stroke="#C17B5B" stroke-width="2"/>
+  <text x="22" y="95" fill="#E9E5DC" font-size="18">Ollama / Local LLMs<tspan x="22" dy="27">ChatGPT / Gemini</tspan></text>
+</svg>

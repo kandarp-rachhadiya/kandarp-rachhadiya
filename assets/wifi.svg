@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 172" fill="#202321" font-family="Arial,Helvetica,sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(20px,-12px) rotate(22deg)}}
+@keyframes pulse{to{transform:scaleY(.21)}}
+@keyframes scan{to{transform:translateX(186px)}}
+@keyframes run{to{stroke-dashoffset:-400}}
+@keyframes rise{to{transform:translateY(-35px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="172" fill="#A6A995"/>
+<g transform="translate(823 86)"><g fill="none" stroke="#202321"><circle r="60"/><circle r="40"/><circle r="20"/><path d="M-94 0H94M0-74V74"/><path d="M0 0L50-33A60 60 0 0 0 0-60Z" fill="#202321" style="animation:turn 6s linear infinite"/></g><circle cx="-35" cy="23" r="6"/><circle cx="35" cy="-3" r="6"/></g>
+<text x="41" y="54" font-size="19" letter-spacing="2">04  /  NETWORK DISCOVERY</text>
+<text x="37" y="125" font-size="56" letter-spacing="-2.6">WiFi Network Scanner</text>
+</svg>

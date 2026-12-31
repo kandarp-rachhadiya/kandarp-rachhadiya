@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 172" fill="#E9E5DC" font-family="Arial,Helvetica,sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(20px,-12px) rotate(22deg)}}
+@keyframes pulse{to{transform:scaleY(.21)}}
+@keyframes scan{to{transform:translateX(186px)}}
+@keyframes run{to{stroke-dashoffset:-400}}
+@keyframes rise{to{transform:translateY(-35px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="172" fill="#292D29"/>
+<g transform="translate(823 86)"><g fill="#A6A995"><circle cx="-91" cy="-39" r="5"/>
+<circle cx="-91" cy="-26" r="2"/>
+<circle cx="-91" cy="-13" r="2"/>
+<circle cx="-91" cy="0" r="2"/>
+<circle cx="-91" cy="13" r="2"/>
+<circle cx="-91" cy="26" r="2"/>
+<circle cx="-91" cy="39" r="2"/>
+<circle cx="-78" cy="-39" r="2"/>
+<circle cx="-78" cy="-26" r="2"/>
+<circle cx="-78" cy="-13" r="5"/>
+<circle cx="-78" cy="0" r="2"/>
+<circle cx="-78" cy="13" r="2"/>
+<circle cx="-78" cy="26" r="2"/>
+<circle cx="-78" cy="39" r="2"/>
+<circle cx="-65" cy="-39" r="2"/>
+<circle cx="-65" cy="-26" r="2"/>
+<circle cx="-65" cy="-13" r="2"/>
+<circle cx="-65" cy="0" r="2"/>
+<circle cx="-65" cy="13" r="5"/>
+<circle cx="-65" cy="26" r="2"/>
+<circle cx="-65" cy="39" r="2"/>
+<circle cx="-52" cy="-39" r="2"/>
+<circle cx="-52" cy="-26" r="2"/>
+<circle cx="-52" cy="-13" r="2"/>
+<circle cx="-52" cy="0" r="2"/>
+<circle cx="-52" cy="13" r="2"/>
+<circle cx="-52" cy="26" r="2"/>
+<circle cx="-52" cy="39" r="5"/>
+<circle cx="-39" cy="-39" r="2"/>
+<circle cx="-39" cy="-26" r="5"/>
+<circle cx="-39" cy="-13" r="2"/>
+<circle cx="-39" cy="0" r="2"/>
+<circle cx="-39" cy="13" r="2"/>
+<circle cx="-39" cy="26" r="2"/>
+<circle cx="-39" cy="39" r="2"/>
+<circle cx="-26" cy="-39" r="2"/>
+<circle cx="-26" cy="-26" r="2"/>
+<circle cx="-26" cy="-13" r="2"/>
+<circle cx="-26" cy="0" r="5"/>
+<circle cx="-26" cy="13" r="2"/>
+<circle cx="-26" cy="26" r="2"/>
+<circle cx="-26" cy="39" r="2"/>
+<circle cx="-13" cy="-39" r="2"/>
+<circle cx="-13" cy="-26" r="2"/>
+<circle cx="-13" cy="-13" r="2"/>
+<circle cx="-13" cy="0" r="2"/>
+<circle cx="-13" cy="13" r="2"/>
+<circle cx="-13" cy="26" r="5"/>
+<circle cx="-13" cy="39" r="2"/>
+<circle cx="0" cy="-39" r="5"/>
+<circle cx="0" cy="-26" r="2"/>
+<circle cx="0" cy="-13" r="2"/>
+<circle cx="0" cy="0" r="2"/>
+<circle cx="0" cy="13" r="2"/>
+<circle cx="0" cy="26" r="2"/>
+<circle cx="0" cy="39" r="2"/>
+<circle cx="13" cy="-39" r="2"/>
+<circle cx="13" cy="-26" r="2"/>
+<circle cx="13" cy="-13" r="5"/>
+<circle cx="13" cy="0" r="2"/>
+<circle cx="13" cy="13" r="2"/>
+<circle cx="13" cy="26" r="2"/>
+<circle cx="13" cy="39" r="2"/>
+<circle cx="26" cy="-39" r="2"/>
+<circle cx="26" cy="-26" r="2"/>
+<circle cx="26" cy="-13" r="2"/>
+<circle cx="26" cy="0" r="2"/>
+<circle cx="26" cy="13" r="5"/>
+<circle cx="26" cy="26" r="2"/>
+<circle cx="26" cy="39" r="2"/>
+<circle cx="39" cy="-39" r="2"/>
+<circle cx="39" cy="-26" r="2"/>
+<circle cx="39" cy="-13" r="2"/>
+<circle cx="39" cy="0" r="2"/>
+<circle cx="39" cy="13" r="2"/>
+<circle cx="39" cy="26" r="2"/>
+<circle cx="39" cy="39" r="5"/>
+<circle cx="52" cy="-39" r="2"/>
+<circle cx="52" cy="-26" r="5"/>
+<circle cx="52" cy="-13" r="2"/>
+<circle cx="52" cy="0" r="2"/>
+<circle cx="52" cy="13" r="2"/>
+<circle cx="52" cy="26" r="2"/>
+<circle cx="52" cy="39" r="2"/>
+<circle cx="65" cy="-39" r="2"/>
+<circle cx="65" cy="-26" r="2"/>
+<circle cx="65" cy="-13" r="2"/>
+<circle cx="65" cy="0" r="5"/>
+<circle cx="65" cy="13" r="2"/>
+<circle cx="65" cy="26" r="2"/>
+<circle cx="65" cy="39" r="2"/>
+<circle cx="78" cy="-39" r="2"/>
+<circle cx="78" cy="-26" r="2"/>
+<circle cx="78" cy="-13" r="2"/>
+<circle cx="78" cy="0" r="2"/>
+<circle cx="78" cy="13" r="2"/>
+<circle cx="78" cy="26" r="5"/>
+<circle cx="78" cy="39" r="2"/>
+<circle cx="91" cy="-39" r="5"/>
+<circle cx="91" cy="-26" r="2"/>
+<circle cx="91" cy="-13" r="2"/>
+<circle cx="91" cy="0" r="2"/>
+<circle cx="91" cy="13" r="2"/>
+<circle cx="91" cy="26" r="2"/>
+<circle cx="91" cy="39" r="2"/></g><path d="M-93 -56v112" stroke="#C17B5B" stroke-width="5" style="animation:scan 3s ease-in-out infinite alternate"/></g>
+<text x="41" y="54" font-size="19" letter-spacing="2">03  /  WEB SECURITY</text>
+<text x="37" y="125" font-size="56" letter-spacing="-2.6">AI Vulnerability Scanner</text>
+</svg>

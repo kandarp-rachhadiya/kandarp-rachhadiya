@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 172" fill="#E9E5DC" font-family="Arial,Helvetica,sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(20px,-12px) rotate(22deg)}}
+@keyframes pulse{to{transform:scaleY(.21)}}
+@keyframes scan{to{transform:translateX(186px)}}
+@keyframes run{to{stroke-dashoffset:-400}}
+@keyframes rise{to{transform:translateY(-35px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="172" fill="#292D29"/>
+<g transform="translate(823 86)"><rect x="-44" y="-65" width="88" height="130" rx="14" fill="none" stroke="#A6A995" stroke-width="3"/><g style="animation:rise 3s ease-in-out infinite alternate"><rect x="-29" y="-6" width="51" height="14" rx="7"/><rect x="-7" y="19" width="36" height="14" rx="7" fill="#C17B5B"/></g><path d="M-12 52h24" stroke="#A6A995" stroke-width="3"/></g>
+<text x="41" y="54" font-size="19" letter-spacing="2">05  /  ANDROID    /    BACKEND</text>
+<text x="37" y="125" font-size="56" letter-spacing="-2.6">SHADOW Phone Server</text>
+</svg>

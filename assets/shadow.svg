@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 254" fill="#E9E5DC" font-family="Arial,Helvetica,sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drift{to{transform:translate(20px,-12px) rotate(22deg)}}
+@keyframes pulse{to{transform:scaleY(.21)}}
+@keyframes scan{to{transform:translateX(186px)}}
+@keyframes run{to{stroke-dashoffset:-400}}
+@keyframes rise{to{transform:translateY(-35px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="254" fill="#202321"/>
+<g transform="translate(823 127)"><g transform="translate(-46 0)" stroke-linecap="round" stroke-width="5"><path stroke="#C17B5B" d="M-175 -7v14" style="animation:pulse 1.6s ease-in-out -0s infinite alternate"/>
+<path stroke="#A6A995" d="M-168 -9v18" style="animation:pulse 1.6s ease-in-out -0.12s infinite alternate"/>
+<path stroke="#A6A995" d="M-161 -11v22" style="animation:pulse 1.6s ease-in-out -0.24s infinite alternate"/>
+<path stroke="#A6A995" d="M-154 -13v26" style="animation:pulse 1.6s ease-in-out -0.36s infinite alternate"/>
+<path stroke="#A6A995" d="M-147 -14v28" style="animation:pulse 1.6s ease-in-out -0.48s infinite alternate"/>
+<path stroke="#A6A995" d="M-140 -16v32" style="animation:pulse 1.6s ease-in-out -0.6s infinite alternate"/>
+<path stroke="#A6A995" d="M-133 -16v32" style="animation:pulse 1.6s ease-in-out -0.72s infinite alternate"/>
+<path stroke="#A6A995" d="M-126 -15v30" style="animation:pulse 1.6s ease-in-out -0.84s infinite alternate"/>
+<path stroke="#A6A995" d="M-119 -14v28" style="animation:pulse 1.6s ease-in-out -0.96s infinite alternate"/>
+<path stroke="#C17B5B" d="M-112 -13v26" style="animation:pulse 1.6s ease-in-out -1.08s infinite alternate"/>
+<path stroke="#A6A995" d="M-105 -14v28" style="animation:pulse 1.6s ease-in-out -1.2s infinite alternate"/>
+<path stroke="#A6A995" d="M-98 -17v34" style="animation:pulse 1.6s ease-in-out -1.3199999999999998s infinite alternate"/>
+<path stroke="#A6A995" d="M-91 -23v46" style="animation:pulse 1.6s ease-in-out -1.44s infinite alternate"/>
+<path stroke="#A6A995" d="M-84 -33v66" style="animation:pulse 1.6s ease-in-out -1.56s infinite alternate"/>
+<path stroke="#A6A995" d="M-77 -45v90" style="animation:pulse 1.6s ease-in-out -1.68s infinite alternate"/>
+<path stroke="#A6A995" d="M-70 -56v112" style="animation:pulse 1.6s ease-in-out -1.7999999999999998s infinite alternate"/>
+<path stroke="#A6A995" d="M-63 -66v132" style="animation:pulse 1.6s ease-in-out -1.92s infinite alternate"/>
+<path stroke="#A6A995" d="M-56 -70v140" style="animation:pulse 1.6s ease-in-out -2.04s infinite alternate"/>
+<path stroke="#C17B5B" d="M-49 -69v138" style="animation:pulse 1.6s ease-in-out -2.16s infinite alternate"/>
+<path stroke="#A6A995" d="M-42 -63v126" style="animation:pulse 1.6s ease-in-out -2.28s infinite alternate"/>
+<path stroke="#A6A995" d="M-35 -53v106" style="animation:pulse 1.6s ease-in-out -2.4s infinite alternate"/>
+<path stroke="#A6A995" d="M-28 -42v84" style="animation:pulse 1.6s ease-in-out -2.52s infinite alternate"/>
+<path stroke="#A6A995" d="M-21 -34v68" style="animation:pulse 1.6s ease-in-out -2.6399999999999997s infinite alternate"/>
+<path stroke="#A6A995" d="M-14 -32v64" style="animation:pulse 1.6s ease-in-out -2.76s infinite alternate"/>
+<path stroke="#A6A995" d="M-7 -37v74" style="animation:pulse 1.6s ease-in-out -2.88s infinite alternate"/>
+<path stroke="#A6A995" d="M0 -48v96" style="animation:pulse 1.6s ease-in-out -3s infinite alternate"/>
+<path stroke="#A6A995" d="M7 -62v124" style="animation:pulse 1.6s ease-in-out -3.12s infinite alternate"/>
+<path stroke="#C17B5B" d="M14 -76v152" style="animation:pulse 1.6s ease-in-out -3.2399999999999998s infinite alternate"/>
+<path stroke="#A6A995" d="M21 -86v172" style="animation:pulse 1.6s ease-in-out -3.36s infinite alternate"/>
+<path stroke="#A6A995" d="M28 -89v178" style="animation:pulse 1.6s ease-in-out -3.48s infinite alternate"/>
+<path stroke="#A6A995" d="M35 -85v170" style="animation:pulse 1.6s ease-in-out -3.5999999999999996s infinite alternate"/>
+<path stroke="#A6A995" d="M42 -75v150" style="animation:pulse 1.6s ease-in-out -3.7199999999999998s infinite alternate"/>
+<path stroke="#A6A995" d="M49 -60v120" style="animation:pulse 1.6s ease-in-out -3.84s infinite alternate"/>
+<path stroke="#A6A995" d="M56 -45v90" style="animation:pulse 1.6s ease-in-out -3.96s infinite alternate"/>
+<path stroke="#A6A995" d="M63 -32v64" style="animation:pulse 1.6s ease-in-out -4.08s infinite alternate"/>
+<path stroke="#A6A995" d="M70 -24v48" style="animation:pulse 1.6s ease-in-out -4.2s infinite alternate"/>
+<path stroke="#C17B5B" d="M77 -20v40" style="animation:pulse 1.6s ease-in-out -4.32s infinite alternate"/>
+<path stroke="#A6A995" d="M84 -20v40" style="animation:pulse 1.6s ease-in-out -4.4399999999999995s infinite alternate"/>
+<path stroke="#A6A995" d="M91 -22v44" style="animation:pulse 1.6s ease-in-out -4.56s infinite alternate"/>
+<path stroke="#A6A995" d="M98 -25v50" style="animation:pulse 1.6s ease-in-out -4.68s infinite alternate"/>
+<path stroke="#A6A995" d="M105 -27v54" style="animation:pulse 1.6s ease-in-out -4.8s infinite alternate"/>
+<path stroke="#A6A995" d="M112 -28v56" style="animation:pulse 1.6s ease-in-out -4.92s infinite alternate"/>
+<path stroke="#A6A995" d="M119 -26v52" style="animation:pulse 1.6s ease-in-out -5.04s infinite alternate"/>
+<path stroke="#A6A995" d="M126 -22v44" style="animation:pulse 1.6s ease-in-out -5.16s infinite alternate"/>
+<path stroke="#A6A995" d="M133 -18v36" style="animation:pulse 1.6s ease-in-out -5.279999999999999s infinite alternate"/>
+<path stroke="#C17B5B" d="M140 -14v28" style="animation:pulse 1.6s ease-in-out -5.3999999999999995s infinite alternate"/>
+<path stroke="#A6A995" d="M147 -11v22" style="animation:pulse 1.6s ease-in-out -5.52s infinite alternate"/>
+<path stroke="#A6A995" d="M154 -9v18" style="animation:pulse 1.6s ease-in-out -5.64s infinite alternate"/>
+<path stroke="#A6A995" d="M161 -7v14" style="animation:pulse 1.6s ease-in-out -5.76s infinite alternate"/>
+<path stroke="#A6A995" d="M168 -6v12" style="animation:pulse 1.6s ease-in-out -5.88s infinite alternate"/>
+<path stroke="#A6A995" d="M175 -6v12" style="animation:pulse 1.6s ease-in-out -6s infinite alternate"/></g></g>
+<text x="41" y="76" font-size="19" letter-spacing="2">01  /  FEATURED    /    LOCAL ASSISTANT</text>
+<text x="37" y="184" font-size="101" letter-spacing="-6">SHADOW AI</text>
+</svg>
